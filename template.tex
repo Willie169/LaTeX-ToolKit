@@ -26,7 +26,7 @@
 \usepackage{amsmath,amssymb,amsthm,centernot,dsfont,esint,mathrsfs,mathtools,metalogo,stmaryrd,tipa,textcomp,textgreek,upgreek,wasysym,yfonts}
 \usepackage{array,booktabs,caption,cellspace,colortbl,diagbox,enumitem,float,graphicx,hanging,longtable,ltxtable,makecell,mdframed,multirow,nicematrix,placeins,ragged2e,subcaption,tabu,xcolor}
 \usepackage{braket,chemfig,csquotes,csvsimple,derivative,listings,listingsutf8,pdfpages,verbatim}
-\usepackage{tikz,tikz-qtree,forest}
+\usepackage{tikz,tikz-qtree,forest}  % forest might not be compatible with \onehalfspacing
 \forestset{
 default preamble={
 for tree={circle,draw}
@@ -961,7 +961,7 @@ breakatwhitespace=false
 \newcommand{\temtitle}{\thispagestyle{empty}\Needspace{1\textheight}\maketitle\setcounter{page}{1}}
 \newcommand{\temtoc}{\Needspace{1\textheight}\tableofcontents}
 \newcommand{\temdoc}{\Needspace{1\textheight}\setcounter{page}{1}}
-\newcommand{\titletocdoc}{\onehalfspacing\temtitle\temtoc\temdoc}
-\newcommand{\titledoc}{\onehalfspacing\temtitle\temdoc}
-\newcommand{\tocdoc}{\onehalfspacing\temtoc\temdoc}
+\newcommand{\titletocdoc}{\temtitle\temtoc\temdoc}
+\newcommand{\titledoc}{\temtitle\temdoc}
+\newcommand{\tocdoc}{\temtoc\temdoc}
 \PhysicsPatch
