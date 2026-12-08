@@ -24,17 +24,20 @@
 \usepackage{needspace,parskip,setspace,titlesec,titling,titletoc}
 \usepackage[defaultlines=8]{nowidow}
 \usepackage{amsmath,amssymb,amsthm,centernot,dsfont,esint,mathrsfs,mathtools,metalogo,stmaryrd,tipa,textcomp,textgreek,upgreek,wasysym,yfonts}
-\usepackage{array,booktabs,caption,cellspace,colortbl,diagbox,enumitem,float,graphicx,hanging,longtable,ltxtable,makecell,mdframed,multirow,nicematrix,placeins,ragged2e,subcaption,tabu,xcolor}
+\usepackage{array,booktabs,caption,cellspace,colortbl,diagbox,float,graphicx,hanging,longtable,ltxtable,makecell,mdframed,multirow,nicematrix,placeins,ragged2e,subcaption,tabu,xcolor}
 \usepackage{braket,chemfig,csquotes,csvsimple,derivative,listings,listingsutf8,pdfpages,verbatim}
-\usepackage{tikz,tikz-qtree,forest}  % forest might not be compatible with \onehalfspacing
+\usepackage{enumitem}
+\setlistdepth{9}
+\usepackage{tikz}
+\usetikzlibrary{circuits.ee.IEC,circuits.logic.US,circuits.logic.IEC}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18} 
+\usepackage{forest}  % forest might not be compatible with \onehalfspacing
 \forestset{
 default preamble={
 for tree={circle,draw}
 }
 }
-\usetikzlibrary{circuits.ee.IEC,circuits.logic.US,circuits.logic.IEC}
-\usepackage{pgfplots}
-\pgfplotsset{compat=1.18} 
 \usepackage{siunitx}
 \usepackage[siunitx]{circuitikz}
 \usepackage[version=4]{mhchem}
