@@ -880,6 +880,8 @@ breakatwhitespace=false
 \DeclareDocumentCommand{\ts}{o}{\IfNoValueTF{#1}{\text{\protect\ }}{\text{\protect\foreach\i in{1,2,...,#1}{\protect\ }}}}
 \DeclareDocumentCommand{\ttimes}{}{\(\times\)}
 \DeclareDocumentCommand{\vsf}{}{\vspace*{\fill}}
+\newenvironment{problem}[1]{\par\bigskip\noindent\textbf{#1}\ \ignorespaces}{\par}
+\newenvironment{answer}{\par\smallskip\noindent\textit{Answer.}\ \ignorespaces}{\par}
 \titleclass{\subsubparagraph}{straight}[\subparagraph]
 \newcounter{subsubparagraph}[subparagraph]
 \titlespacing*{\subsubparagraph}{\parindent}{3.25ex plus 1ex minus .2ex}{1em}
